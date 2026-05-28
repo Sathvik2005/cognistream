@@ -1,0 +1,6 @@
+{
+  "name": "CogniStream",
+  "description": "Turn information into intuition with an AI-powered cognitive mastery suite focusing on visual learning, adaptive SRS quizzes, and Socratic speech integrations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
